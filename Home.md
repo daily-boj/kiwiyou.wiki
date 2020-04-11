@@ -10,3 +10,4 @@
 - [1373 2진수 8진수](https://github.com/daily-boj/kiwiyou/wiki/1373-2%EC%A7%84%EC%88%98-8%EC%A7%84%EC%88%98)
 - [3213 피자](https://github.com/daily-boj/kiwiyou/wiki/3213-%ED%94%BC%EC%9E%90)
 - [1068 트리](https://github.com/daily-boj/kiwiyou/wiki/1068-%ED%8A%B8%EB%A6%AC)
+- [1043 거짓말](https://github.com/daily-boj/kiwiyou/wiki/1043-%EA%B1%B0%EC%A7%93%EB%A7%90)
