@@ -11,3 +11,6 @@
 - [3213 피자](https://github.com/daily-boj/kiwiyou/wiki/3213-%ED%94%BC%EC%9E%90)
 - [1068 트리](https://github.com/daily-boj/kiwiyou/wiki/1068-%ED%8A%B8%EB%A6%AC)
 - [1043 거짓말](https://github.com/daily-boj/kiwiyou/wiki/1043-%EA%B1%B0%EC%A7%93%EB%A7%90)
+- [3447 버그왕](https://github.com/daily-boj/kiwiyou/wiki/3447-%EB%B2%84%EA%B7%B8%EC%99%95)
+- [9461 파도반 수열](https://github.com/daily-boj/kiwiyou/wiki/9461-%ED%8C%8C%EB%8F%84%EB%B0%98-%EC%88%98%EC%97%B4)
+- [1149 RGB거리](https://github.com/daily-boj/kiwiyou/wiki/1149-RGB%EA%B1%B0%EB%A6%AC)
